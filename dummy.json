@@ -1,0 +1,17 @@
+    {
+        "categories": [
+            {
+                "type": "banner",
+                "name": "Slider",
+                "slug": "slider",
+                "description": "Banner untuk menampilkan slider"
+            },
+            {
+                "type": "banner",
+                "name": "Sidebar",
+                "slug": "sidebar",
+                "description": "Banner untuk menampilkan sidebar"
+            }
+        ],
+        "posts": []
+    }
