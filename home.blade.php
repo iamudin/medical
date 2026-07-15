@@ -3,9 +3,16 @@
         <div>
             <p class="mt-0 text-slate-600 font-bold">Selamat datang di Website Resmi</p>
             <h1 class="text-3xl sm:text-4xl font-bold text-[var(--blue-mid)] leading-tight">
-                {{ get_option('nama_organisasi') }} Kabupaten {{ get_option('kabupaten') }}
+                {{ get_option('nama_organisasi') }}
             </h1>
 
+            <div class="mt-4 flex flex-wrap items-center gap-2 text-sm font-medium text-slate-600">
+                <span class="bg-slate-100 px-3 py-1 rounded-full border border-slate-200 flex items-center gap-2">
+                    <i class="fas fa-map-marker-alt text-red-500"></i> {{ get_option('alamat') }}
+                </span>
+
+
+            </div>
 
             <div class="mt-6 flex gap-3">
                 <a href="#layanan"
